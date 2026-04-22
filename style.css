@@ -47,6 +47,12 @@ body {
     margin: 30px 0;
 }
 
+.btn {
+    background-color: #7a2e3a !important;
+    border-color: #7a2e3a !important;
+    color: white !important;
+}
+
 .input-box input {
     width: 100%;
     height: 100%;
@@ -100,4 +106,9 @@ body {
 
 .register-link p a:hover {
     text-decoration: underline;
+}
+
+.swal2-confirm {
+    background-color: #e8c3c8 !important;
+    border-color: #e8c3c8 !important;
 }
